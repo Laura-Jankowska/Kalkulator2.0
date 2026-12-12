@@ -1,1 +1,1 @@
-﻿print("KALKULR")
+﻿print("KALKULATOR")
